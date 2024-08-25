@@ -1,0 +1,1 @@
+[Link to robot arm in action](https://photos.app.goo.gl/U6A4RJEu9vNRj9cv5)
